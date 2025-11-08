@@ -13,7 +13,7 @@ const sendEmail = async (options) => {
   });
 
   const mailOptions = {
-    from: `ONetwork Forum <${process.env.SMPT_USERNAME}>`,
+    from: `Forum Fusion <${process.env.SMPT_USERNAME}>`,
     to: options.email,
     subject: options.subject,
     text: options.text,

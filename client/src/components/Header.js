@@ -50,7 +50,7 @@ const Header = () => {
         <Navbar expand="lg">
           <Container>
             <Link to="/" onClick={() => dispatch(setSearchQuery(""))}>
-              <Navbar.Brand>Forum Logo</Navbar.Brand>
+              <Navbar.Brand>Forum Fusion</Navbar.Brand>
             </Link>
             <Navbar.Toggle aria-controls="navbarsupportedcontent" />
             <Navbar.Collapse id="navbarsupportedcontent">

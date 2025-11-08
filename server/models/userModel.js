@@ -58,11 +58,11 @@ const UserSchema = new mongoose.Schema({
     type: String,
     trim: true,
     maxlength: 500,
-    default: "A new user of ONetwork forum",
+    default: "A new user of Forum Fusion",
   },
   isVerified: {
     type: Boolean,
-    default: false,
+    default: true,
   },
   following: [
     {

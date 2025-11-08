@@ -561,7 +561,7 @@ module.exports = (user, token) => `
                                                                             <tbody>
                                                                                 <tr style="vertical-align: top;">
                                                                                     <td align="left" valign="middle" style="word-break: break-word; border-collapse: collapse !important; vertical-align: top;">
-                                                                                        <a href="https://twitter.com/Sphinxo_Dz" title="Twitter" target="_blank">
+                                                                                        <a href="https://twitter.com/" title="Twitter" target="_blank">
                                                                                             <img
                                                                                                 src="https://res.cloudinary.com/djuxwysbl/image/upload/v1674151972/email_assets/image-1_l7g8jl.png"
                                                                                                 alt="Twitter"
@@ -610,7 +610,7 @@ module.exports = (user, token) => `
                                                                             <tbody>
                                                                                 <tr style="vertical-align: top;">
                                                                                     <td align="left" valign="middle" style="word-break: break-word; border-collapse: collapse !important; vertical-align: top;">
-                                                                                        <a href="https://instagram.com/ilyas_belfar" title="Instagram" target="_blank">
+                                                                                        <a href="https://instagram.com/kamlesh.014" title="Instagram" target="_blank">
                                                                                             <img
                                                                                                 src="https://res.cloudinary.com/djuxwysbl/image/upload/v1674151971/email_assets/image-3_zredhm.png"
                                                                                                 alt="Instagram"
@@ -659,7 +659,7 @@ module.exports = (user, token) => `
                                                                             <tbody>
                                                                                 <tr style="vertical-align: top;">
                                                                                     <td align="left" valign="middle" style="word-break: break-word; border-collapse: collapse !important; vertical-align: top;">
-                                                                                        <a href="https://facebook.com/sphinxo.dz" title="Facebook" target="_blank">
+                                                                                        <a href="https://facebook.com/" title="Facebook" target="_blank">
                                                                                             <img
                                                                                                 src="https://res.cloudinary.com/djuxwysbl/image/upload/v1674151972/email_assets/image-2_gnu1ek.png"
                                                                                                 alt="Facebook"
@@ -708,7 +708,7 @@ module.exports = (user, token) => `
                                                                             <tbody>
                                                                                 <tr style="vertical-align: top;">
                                                                                     <td align="left" valign="middle" style="word-break: break-word; border-collapse: collapse !important; vertical-align: top;">
-                                                                                        <a href="https://github.com/ilyasbelfar" title="GitHub" target="_blank">
+                                                                                        <a href="https://github.com/kamlesh014" title="GitHub" target="_blank">
                                                                                             <img
                                                                                                 src="https://res.cloudinary.com/djuxwysbl/image/upload/v1674151971/email_assets/image-6_pmqmr6.png"
                                                                                                 alt="GitHub"
@@ -794,7 +794,7 @@ module.exports = (user, token) => `
                                                             <td class="v-container-padding-padding" style="overflow-wrap: break-word; word-break: break-word; padding: 10px; font-family: roboto;" align="left">
                                                                 <div style="color: #908f8f; line-height: 190%; text-align: center; word-wrap: break-word;">
                                                                     <p style="font-size: 14px; line-height: 190%;">
-                                                                        © 2023 ONetwork Forum. All Rights Reserved.
+                                                                        © 2025 ONetwork Forum. All Rights Reserved.
                                                                     </p>
                                                                 </div>
                                                             </td>

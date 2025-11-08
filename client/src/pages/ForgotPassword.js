@@ -22,7 +22,7 @@ const ForgotPassword = () => {
   );
 
   useEffect(() => {
-    document.title = `Forgot Password | ONetwork Forum`;
+    document.title = `Forgot Password | Forum Fusion`;
   }, []);
 
   const handleSubmit = async (e) => {
